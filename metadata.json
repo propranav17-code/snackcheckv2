@@ -1,0 +1,7 @@
+{
+  "name": "SnackCheck - Smart Food Analyzer",
+  "description": "Analyze packaged food healthiness using AI and real nutrition data from Open Food Facts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
